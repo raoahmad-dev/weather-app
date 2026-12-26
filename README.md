@@ -6,7 +6,7 @@ A clean, responsive JavaScript-based web application that fetches and displays r
 
 ## 🌐 Live Demo
 
-[Visit Weather App](https://raoahmad-dev.github.io/weather-app/)
+[Visit Weather App](https://appweatherproj.netlify.app/)
 
 ---
 
